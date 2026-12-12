@@ -6,7 +6,6 @@
 6. Collatz: Tao proved that almost all numbers come close to 1, but the general case persists.
 7. Jacobian: open since 1939, with many reductions, but without decisive progress.
 8. abc: Mochizuki's proof is disputed, so its status is uncertain.
-
 9. P vs NP: there are theoretical "barriers" that block known techniques.
 10. Birch–Swinnerton-Dyer: only works in low-rank cases (0 and 1).
 11. Hodge: requires very advanced algebraic geometry, with little overall progress.
